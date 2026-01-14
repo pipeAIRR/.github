@@ -64,7 +64,7 @@ The pipelines were built based on the [Yaari lab framework](https://hub.docker.c
 
 ### ViaFoundry access
 
-Please note to access the ViaFoundry pipeline you will need to create an account. You can create an account by contacting the ViaFoundry team [support@viascientific.com](support@viascientific.com), for further information please go [here](https://viascientific.github.io/vfdocs/ViaFoundry/quick/#signing-up)
+Please note to access the ViaFoundry pipeline you will need to create an account. You can create an account by contacting the ViaFoundry team [support@viascientific.com](support@viascientific.com), for further information please go [here](https://docs.viascientific.com/get-started/first-steps/sign-up/)
 
 ## Citations:
 
